@@ -1,5 +1,7 @@
 # weibull-reliability-kit
 
+[![ci](https://github.com/andrew-myers-collab/weibull-reliability-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/weibull-reliability-kit/actions/workflows/ci.yml)
+
 ## Problem
 
 Life data from tests or from the field mixes failed units with units that are still running (suspensions). A fit that ignores the suspensions, or uses the wrong ranks, gives a life estimate that is too low. This tool fits a two-parameter Weibull distribution to failure and suspension data with median rank regression (MRR) and with maximum likelihood (MLE). It prints the shape and scale, mean life, B-life, reliability and hazard at given times, data warnings, and an SVG Weibull probability plot. It uses the Python standard library only.
